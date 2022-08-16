@@ -1,3 +1,4 @@
+``` 
 #!/bin/bash
 set -e
 
@@ -65,3 +66,4 @@ function start {
 ########################
 download_env_variables
 start
+```
